@@ -1,0 +1,6 @@
+{
+  "name": "LearnLoop",
+  "description": "Smart Student Learning Platform with centralized study materials, custom task tracking, interactive quizzes, discussion boards, and personalized AI-powered chat tutoring, roadmaps, resume builders, and interview prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

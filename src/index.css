@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #0b1326;
+  --color-surface-dim: #0b1326;
+  --color-surface-bright: #31394d;
+  --color-surface-container-lowest: #060e20;
+  --color-surface-container-low: #131b2e;
+  --color-surface-container: #171f33;
+  --color-surface-container-high: #222a3d;
+  --color-surface-container-highest: #2d3449;
+  --color-on-surface: #dae2fd;
+  --color-on-surface-variant: #c7c4d7;
+  --color-outline: #908fa0;
+  --color-outline-variant: #464554;
+  --color-primary: #c0c1ff;
+  --color-on-primary: #1000a9;
+  --color-primary-container: #8083ff;
+  --color-secondary: #d0bcff;
+  --color-secondary-container: #571bc1;
+  --color-on-secondary-container: #c4abff;
+  --color-tertiary: #4cd7f6;        /* cyan — reserved for AI features only */
+  --color-tertiary-container: #009eb9;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-background: #0b1326;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-geist: "Geist", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .display-lg {
+    font-size: 2rem; /* 32px on mobile */
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-family: var(--font-geist);
+  }
+  @media (min-width: 640px) {
+    .display-lg {
+      font-size: 3rem; /* 48px on desktop */
+      letter-spacing: -0.04em;
+    }
+  }
+
+  .headline-md {
+    font-size: 1.5rem; /* 24px */
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    font-family: var(--font-geist);
+  }
+
+  .body-lg {
+    font-size: 1.125rem; /* 18px */
+    font-weight: 400;
+    line-height: 1.6;
+    font-family: var(--font-sans);
+  }
+
+  .body-md {
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+    line-height: 1.5;
+    font-family: var(--font-sans);
+  }
+
+  .label-md {
+    font-size: 0.875rem; /* 14px */
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1;
+    text-transform: uppercase;
+    font-family: var(--font-geist);
+  }
+
+  .code-sm {
+    font-size: 0.8125rem; /* 13px */
+    font-weight: 400;
+    line-height: 1.4;
+    font-family: var(--font-geist);
+  }
+
+  .glass-panel {
+    background: rgba(19, 27, 46, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  }
+
+  .glass-reflection {
+    background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%);
+  }
+
+  .liquid-progress {
+    background: linear-gradient(90deg, #c0c1ff 0%, #d0bcff 100%);
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.2);
+  }
+
+  .aura-shadow {
+    box-shadow: 0 0 30px rgba(76, 215, 246, 0.2), 0 0 60px rgba(128, 131, 255, 0.1);
+  }
+
+  .sidebar-active {
+    background: rgba(87, 27, 193, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #c4abff;
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.float-animation {
+  animation: float 4s ease-in-out infinite;
+}
+
+body {
+  background-color: #0b1326;
+  color: #dae2fd;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+}
